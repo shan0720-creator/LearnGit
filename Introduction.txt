@@ -1,0 +1,7 @@
+Hi, I'm Shantanu. I have around 2 years of experience in software development, primarily working with Java, Spring Boot, and backend technologies.
+
+I have experience working with REST APIs, SQL, Hibernate, and microservices. I'm also familiar with Git, Maven, and AWS.
+
+Apart from Java, I've been exploring full-stack technologies like React and Node.js to broaden my development skills.
+
+I'm passionate about problem-solving and building scalable applications, and I'm currently looking for an opportunity where I can contribute to real-world projects and grow as a backend developer.
